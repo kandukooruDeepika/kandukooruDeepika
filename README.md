@@ -14,16 +14,6 @@
 - I enjoy working on projects and solving problems.
 - I am continuously improving my technical knowledge.
 
-🛠️ Technical Skills
-
-- Python
-- Java
-- C Programming
-- HTML
-- CSS
-- SQL
-- Git & GitHub
-
 🚀 Projects
 
 - Women's Safety App with Live Location, SOS Alerts and Emergency Response System.
@@ -32,11 +22,6 @@
 
 To become a skilled software developer and build useful real-world applications.
 
-🌱 Currently Learning
-
-- Programming
-- Web Development
-- Data Structures and Algorithms
 
 🤝 Connect With Me
 
