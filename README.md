@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <!--
-**kandukooruDeepika/kandukooruDeepika** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**kandukooruDeepika** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 🎓 B.Tech Computer Science and Engineering Student
 
