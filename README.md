@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<!--
+
 **kandukooruDeepika** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 🎓 B.Tech Computer Science and Engineering Student
@@ -42,6 +42,6 @@ To become a skilled software developer and build useful real-world applications.
 
 - GitHub: @kandukooruDeepika
 
---->
+
 
 ⭐ Thanks for visiting my GitHub profile!
