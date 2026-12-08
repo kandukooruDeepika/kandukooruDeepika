@@ -42,6 +42,6 @@ To become a skilled software developer and build useful real-world applications.
 
 - GitHub: @kandukooruDeepika
 
----
+--->
 
 ⭐ Thanks for visiting my GitHub profile!
